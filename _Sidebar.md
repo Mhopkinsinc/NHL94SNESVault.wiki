@@ -1,6 +1,6 @@
 | **Contents** |
 |:-----------|
-| [Home](https://github.com/username/repo/wiki/Home) |
-| [Installation](https://github.com/username/repo/wiki/Installation) |
-| [Usage](https://github.com/username/repo/wiki/Usage) |
-| [Contributing](https://github.com/username/repo/wiki/Contributing) |
+| [Home](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Home) |
+| [Installation](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Installation) |
+| [Usage](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Usage) |
+| [Contributing](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Contributing) |
