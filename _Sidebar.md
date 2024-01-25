@@ -1,9 +1,13 @@
-| **Contents** |
+| **WIKI** |
 |:-----------|
-| [Home](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Home) |
-| [Installation / Setup](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Installation) |
+| [About](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/About) |
+| [Installation / Setup]|
 | &nbsp;&nbsp;&nbsp;&nbsp;[Windows](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Windows) |
 | &nbsp;&nbsp;&nbsp;&nbsp;[Mac](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/macOS) |
 | &nbsp;&nbsp;&nbsp;&nbsp;[Linux](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Linux) |
+| [List of Enhancements]|
+| &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 Hacks](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Hacks) |
+| &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 Bug fixes](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Bugfixes) |
+| &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 New Features](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Bugfixes) |
 | [Usage](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Usage) |
 | [Contributing](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Contributing) |
