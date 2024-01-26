@@ -10,7 +10,7 @@
 * This will create a new NHL94SNESVault folder inside the folder you select
 * Click "Select as Repository Destination" button
 
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/a683da1c-7e37-417f-929c-27fb5d8bfad8)
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/d136a2bd-d618-47ba-9759-f69fecbdb96e)
 
 ### 4. Open the cloned repository
 * Click the "Open" button when prompted to open the cloned repository
@@ -21,8 +21,7 @@
 * Click the "Trust authors of all files ..." checkbox
 * Click the Yes, I trust the authors button
 
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/c78a2539-fe41-41ee-91a6-1cd97125b494)
-
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/728599cc-494e-4312-abba-b32e56cf6e19)
 
 ### 5b. Install the Recommended extensions
 * Click the "Install" button to install the recommended extensions for editing in the future.
