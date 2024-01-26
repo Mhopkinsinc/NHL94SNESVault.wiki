@@ -1,30 +1,48 @@
-Linux (Work in Progress)
+###  1. Install [Visual Studio Code - Linux](https://code.visualstudio.com/download)
+###  2. Clone the Repository
+* Open Visual Studio Code
+* Click the "Clone Git Repository" Link
+* Paste the repository link https://github.com/Mhopkinsinc/NHL94SNESVault.git and hit enter
 
-1.
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/c679ee60-b537-4810-a14a-01b6fa58b931)
-2.
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/7e2abc6d-45fc-4698-9830-c95fe1db0ff6)
-3.
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/46195b32-9342-49fe-a723-e0d7fee082e0)
-4.
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/9a804757-8c99-4243-a852-dd2daa8da004)
-5.
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/7152c87d-5ecb-4be7-b95a-f1c2371e31f0)
-6.
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/87dda191-6188-4ff0-b13b-e87a2ee9bd61)
-7.
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/72099f16-e731-4379-a52f-febe26a1edb3)
-8.
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/9da89bf5-2dfe-47d3-8331-158fc813f24f)
-9.
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/4118ba19-7e31-44a3-b278-0d8469db53bb)
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/d573609e-be82-4d84-bbfe-8ef212f0ec79)
 
+### 3. Select a folder to save the project
+* This will create a new NHL94SNESVault folder inside the folder you select
+* Click "Select as Repository Destination" button
 
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/a683da1c-7e37-417f-929c-27fb5d8bfad8)
 
+### 4. Open the cloned repository
+* Click the "Open" button when prompted to open the cloned repository
 
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/77f74527-76ab-4426-a3b6-eceb03446689)
 
+### 5(a). Trust the authors
+* Click the "Trust authors of all files ..." checkbox
+* Click the Yes, I trust the authors button
 
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/c78a2539-fe41-41ee-91a6-1cd97125b494)
 
 
+### 5b. Install the Recommended extensions
+* Click the "Install" button to install the recommended extensions for editing in the future.
 
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/b27a404f-163b-4d6e-9e05-75e4fce753b3)
 
+### 6. (Optional) Enable Rom Hacks - Edit Src/Config.asm
+* Edit the Config.asm file found in the Src folder to enable or disable the available hacks.
+* Enable a hack by setting the value = 1 Disable a hack by setting the value = 0
+
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/a3d8cb9c-6cc2-4ed3-906a-87310372c3a2)
+
+### 7. Compile the rom
+* Expand the Task Runner (Towards the bottom left of the screen)
+* Click the " 1 - Compile Roms" Task to build the rom
+
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/989ab962-640d-471d-a8b1-ffb54055f0fb)
+
+### 8. Success
+* The task will compile .smc & .sfc versions of the rom.
+* Copy the rom to your emulator of choice to test.
+
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/8d4410d6-ff20-4b4a-84b6-5e3cc7da3f05)
