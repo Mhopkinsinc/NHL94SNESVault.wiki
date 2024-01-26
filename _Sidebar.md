@@ -7,7 +7,7 @@
 | &nbsp;&nbsp;&nbsp;&nbsp;[Linux](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Linux) |
 | List of Enhancements|
 | &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 Hacks](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Hacks) |
-| &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 Bug fixes](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Bugfixes) |
+| &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 Bug fixes](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Bug-Fixes) |
 | &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 New Features](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/New-Features) |
 | Tutorials|
 | &nbsp;&nbsp;&nbsp;&nbsp;[Planned Tutorials](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Tutorial) |
