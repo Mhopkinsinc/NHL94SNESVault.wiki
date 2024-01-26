@@ -33,7 +33,7 @@
 * Edit the Config.asm file found in the Src folder to enable or disable the available hacks.
 * Enable a hack by setting the value = 1 Disable a hack by setting the value = 0
 
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/a3d8cb9c-6cc2-4ed3-906a-87310372c3a2)
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/5f60dece-238a-45f9-9ffe-29131cbad318)
 
 ### 7. Compile the rom
 * Expand the Task Runner (Towards the bottom left of the screen)
