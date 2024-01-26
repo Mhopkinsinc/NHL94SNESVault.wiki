@@ -11,5 +11,6 @@
 | &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 New Features](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/New-Features) |
 | Tutorials|
 | &nbsp;&nbsp;&nbsp;&nbsp;[Planned Tutorials](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Tutorial) |
+| Other|
 | [Usage](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Usage) |
 | [Contributing](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Contributing) |
