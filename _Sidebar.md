@@ -8,7 +8,7 @@
 | List of Enhancements|
 | &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 Hacks](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Hacks) |
 | &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 Bug fixes](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Bugfixes) |
-| &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 New Features](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/New Features) |
+| &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 New Features](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/NewFeatures) |
 | Tutorials|
 | &nbsp;&nbsp;&nbsp;&nbsp;[Planned Tutorials](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Tutorial) |
 | [Usage](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Usage) |
