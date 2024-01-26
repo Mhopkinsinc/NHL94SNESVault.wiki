@@ -32,7 +32,7 @@
 * Expand the Task Runner (Towards the bottom left of the screen)
 * Click the " 1 - Compile Roms" Task to build the rom
 
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/f238c3b6-624e-4d67-9078-aee34523c2c3)
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/9992e3fd-e917-4501-823f-99470709351f)
 
 ### 8. Success
 * The task will compile .smc & .sfc versions of the rom.
