@@ -10,6 +10,6 @@
 | &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 Bug fixes](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Bugfixes) |
 | &nbsp;&nbsp;&nbsp;&nbsp;[List of 94 New Features](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/NewFeatures) |
 | Tutorials|
-| &nbsp;&nbsp;&nbsp;&nbsp;[Coming Soon](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Tutorial) |
+| &nbsp;&nbsp;&nbsp;&nbsp;[Planned Tutorials](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Tutorial) |
 | [Usage](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Usage) |
 | [Contributing](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Contributing) |
