@@ -4,7 +4,7 @@
 * Click the "Clone Git Repository" Link
 * Paste the repository link https://github.com/Mhopkinsinc/NHL94SNESVault.git and hit enter
 
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/d573609e-be82-4d84-bbfe-8ef212f0ec79)
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/c3054c93-af3c-4ad3-84fe-528520f1b29d)
 
 ### 3. Select a folder to save the project
 * This will create a new NHL94SNESVault folder inside the folder you select
