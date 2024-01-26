@@ -22,17 +22,17 @@
 
 ![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/716b432a-d254-4e0e-9d90-7427b83474e0)
 
-### 6. Compile the rom
+### 6. (Optional) Enable Rom Hacks - Edit Src/Config.asm
+* Edit the Config.asm file found in the Src folder to enable or disable the available hacks.
+* Enable a hack by setting the value = 1 Disable a hack by setting the value = 0
+
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/b2e55cf9-702e-486b-99da-e683f7848df6)
+
+### 7. Compile the rom
 * Expand the Task Runner (Towards the bottom left of the screen)
 * Click the " 1 - Compile Roms" Task to build the rom
 
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/58f4055c-29df-4f83-9c9a-203c143c5e7f)
-
-### 7. Enable Rom Hacks - Edit Src/Config.asm (Optional)
-* Edit the Config.asm file to enable or disable the available hacks.
-* Then re-compile the rom by running step 6 again.
-
-![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/2bbc1ab5-0d4a-4fdb-a07a-8928c9a79d4c)
+![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/f238c3b6-624e-4d67-9078-aee34523c2c3)
 
 ### 8. Success
 * The task will compile .smc & .sfc versions of the rom.
