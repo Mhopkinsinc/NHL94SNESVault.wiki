@@ -1,5 +1,3 @@
-# Contributing
-
 - Discussions
     - Use the Discussions Tab for Q & A or share info regarding NHL 94' for SNES
 
