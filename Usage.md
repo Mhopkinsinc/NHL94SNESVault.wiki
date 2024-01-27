@@ -1,4 +1,4 @@
-# Usage
+# Legal Usage
 
 - This project is intended for educational purposes and should be used ethically and legally. Please ensure that you adhere to the following guidelines when using the tools and files provided in this repository.
     
