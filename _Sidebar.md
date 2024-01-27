@@ -12,5 +12,5 @@
 | Tutorials|
 | &nbsp;&nbsp;&nbsp;&nbsp;[Planned Tutorials](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Tutorial) |
 | Other|
-| &nbsp;&nbsp;&nbsp;&nbsp;[Usage](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Usage) |
+| &nbsp;&nbsp;&nbsp;&nbsp;[Legal Usage](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Usage) |
 | &nbsp;&nbsp;&nbsp;&nbsp;[Contributing](https://github.com/Mhopkinsinc/NHL94SNESVault/wiki/Contributing) |
