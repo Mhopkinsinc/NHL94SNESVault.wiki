@@ -1,4 +1,6 @@
-###  1. Install [Visual Studio Code - Linux](https://code.visualstudio.com/download)
+###  1. Install 
+* [Git - Linux](https://git-scm.com/download/linux)
+* [Visual Studio Code - Linux](https://code.visualstudio.com/download)
 ###  2. Clone the Repository
 * Open Visual Studio Code
 * Click the "Clone Git Repository" Link
