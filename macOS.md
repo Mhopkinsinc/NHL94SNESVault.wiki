@@ -1,4 +1,7 @@
-###  1. Install [Visual Studio Code - Mac](https://code.visualstudio.com/download)
+###  1. Install 
+* [Git - Mac](https://git-scm.com/download/mac)
+* [Visual Studio Code - Mac](https://code.visualstudio.com/download) * All the default install values will work.
+
 ###  2. Clone the Repository
 * Open Visual Studio Code
 * Click the "Clone Git Repository" Link
@@ -37,7 +40,7 @@
 ### 8. Success
 * The task will compile .smc & .sfc versions of the rom.
 * Copy the rom to your emulator of choice to test.
-* Secondary click the .smc or .sfc file to find the folder location
+    * Secondary click the .smc or .sfc file to find the folder location
 
 ![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/8e81070f-a725-425a-a408-08d1531fcf3e)
 ![image](https://github.com/Mhopkinsinc/NHL94SNESVault/assets/6633388/7bc2cebd-b6b6-477e-a0b3-8765c587f948)
