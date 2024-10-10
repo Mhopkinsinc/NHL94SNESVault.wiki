@@ -9,5 +9,4 @@
 * [Disable Goal Posts](https://github.com/Mhopkinsinc/NHL94SNESVault/issues/43)
 * [Skip EA + NHL Flying Pucks Intro](https://github.com/Mhopkinsinc/NHL94SNESVault/issues/49)
 * [Allow Forwards & Defense To Play Any Position](https://github.com/Mhopkinsinc/NHL94SNESVault/issues/9)
-* [Save & Show Body Checks Per Player](https://github.com/Mhopkinsinc/NHL94SNESVault/issues/61)
 
